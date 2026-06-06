@@ -1,3 +1,9 @@
+---
+title: Recent auto-commits
+kind: log
+status: stable
+---
+
 # Recent auto-commits
 
 This is the audit log for KB self-modification. Every auto-commit appends one line here.
