@@ -1,0 +1,17 @@
+# Trigger registry. Each entry maps prompt patterns to KB entries to surface.
+#
+# Schema:
+#   id          stable slug, used for revert/audit
+#   description one-line human note
+#   when        OR list of conditions (keyword or regex). Any match fires.
+#   loads       list of KB entry paths to inject into context
+#   routes_to   optional list of sibling KBs to also consult, format: <kb-name>:<path>
+
+triggers:
+  - id: example-trigger
+    description: Example -- replace with your own.
+    when:
+      - keyword: "example"
+    loads:
+      - style/INDEX.md
+    routes_to: []
