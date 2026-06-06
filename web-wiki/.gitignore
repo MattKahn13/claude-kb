@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+.obsidian/workspace.json
+.obsidian/workspace-*.json
+
+# Local cookie / state -- never commit secrets
+*.cookies.json
+.env
+.web_agent/

@@ -1,0 +1,9 @@
+# Working files -- never commit
+cookies.pkl
+*.log
+*_checkpoint.json
+products/
+product_photos/
+output/
+*.pkl
+__pycache__/
