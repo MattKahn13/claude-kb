@@ -1,0 +1,17 @@
+---
+name: <slug>
+description: <one-line, <=120 chars>
+---
+
+# <Title>
+
+<Lead with the rule or fact itself in one or two sentences.>
+
+**Why:** <the root cause, motivation, or supporting observation that justifies this entry.>
+
+**How to apply:** <when/where this kicks in; what reader behavior changes because of this entry.>
+
+## Related
+
+- [[related-entry-slug]]
+- [[another-related-slug]]

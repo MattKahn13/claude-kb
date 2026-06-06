@@ -1,0 +1,29 @@
+---
+name: <your-kb-slug>-manifest
+description: One-screen routing table for <your-kb-name>. Read first.
+---
+
+# <Your KB Name> Manifest
+
+## What this is
+
+<One paragraph: what this KB is, who reads it (Claude first / humans second), and the single sentence that explains why it exists.>
+
+## Routing by task signal
+
+| Task signal | Read |
+|---|---|
+| <signal-1> | `<directory-or-entry>` |
+| <signal-2> | `<directory-or-entry>` |
+| Term unclear | `glossary.md` |
+
+If multiple rows match, pick the most specific. If none match, fall back to the cold-start reading order.
+
+## Cold-start reading order
+
+1. <entry-1> -- <why this is first>
+2. <entry-2> -- <why this is next>
+
+## Convention
+
+Entries use frontmatter (name, description). Cross-references use Obsidian-style `[[link]]`. Use `--` not em-dashes.

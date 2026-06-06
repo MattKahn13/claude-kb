@@ -1,0 +1,22 @@
+{
+  "env": {
+    "CLAUDE_KB_ROOT": "<absolute-path-to-your-claude-kb-clone>"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "command": "python <absolute-path>/templates/SessionStart-loader.py"
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "command": "python <absolute-path>/templates/UserPromptSubmit-router.py"
+      }
+    ],
+    "Stop": [
+      {
+        "command": "python <absolute-path>/templates/Stop-reminder.py"
+      }
+    ]
+  }
+}

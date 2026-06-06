@@ -1,0 +1,25 @@
+# <Your KB Name>
+
+<One paragraph: what this KB is, who consumes it, why it exists.>
+
+## What's inside
+
+- `manifest/INDEX.md` -- routing table by task signal (read first)
+- `<facet>/` -- <what lives here>
+- ...
+
+## How to use it
+
+**Zero-setup:** clone the repo, tell Claude "the KB lives at `<path>`, read `manifest/INDEX.md` first."
+
+**Manual-load:** install the `/kb-load` slash command from `templates/`, then `/kb-load <path>` reads any entry.
+
+**Auto-load:** wire `SessionStart-loader.py` into your `settings.json`. The manifest auto-loads every session.
+
+## Growing this KB
+
+See `methodology/improvement-loop.md` and `methodology/lesson-capture.md`. Use `/lesson` to capture as you work.
+
+## License
+
+<MIT or your choice>

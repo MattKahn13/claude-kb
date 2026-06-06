@@ -1,0 +1,29 @@
+# Trigger registry. Each entry maps prompt patterns to KB entries to surface
+# when Claude reads an incoming user prompt.
+#
+# Schema:
+#   id           -- short kebab-case identifier
+#   description  -- one-line human-readable note
+#   when         -- list of conditions; ANY-match triggers the entry
+#                   each condition: { keyword: "<lowercased substring>" }
+#   loads        -- list of KB-relative paths to surface
+#   routes_to    -- list of sibling-KB names to also consult (optional)
+
+triggers:
+  - id: writing-email
+    description: User is drafting an email
+    when:
+      - keyword: "email"
+      - keyword: "draft"
+    loads:
+      - style/email/INDEX.md
+    routes_to: []
+
+  - id: kb-routing
+    description: User is asking how the KB itself works
+    when:
+      - keyword: "manifest"
+      - keyword: "trigger registry"
+    loads:
+      - methodology/INDEX.md
+    routes_to: []
